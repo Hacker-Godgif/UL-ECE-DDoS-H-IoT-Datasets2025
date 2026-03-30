@@ -20,7 +20,8 @@ Affiliation: University of Limerick (UL), Ireland
 """
 
 import math
-
+import pandas as pd
+import re
 def get_time(time_stamp):
   splited_time_stamp = time_stamp.split(':')
 
@@ -95,8 +96,7 @@ def get_threshold(time_stamps):
 
   return threshold
 
-import pandas as pd
-import re
+
 def get_data_frame(file_path):
   # Read the content of the text file
   with open(file_path, 'r') as file:
